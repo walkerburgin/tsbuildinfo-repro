@@ -1,0 +1,6 @@
+{
+  "name": "@monorepo/foo-lib",
+  "dependencies": {
+    "@monorepo/bar-lib": "workspace:*"
+  }
+}
